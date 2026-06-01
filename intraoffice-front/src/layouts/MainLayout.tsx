@@ -1,4 +1,12 @@
-const MainLayout = ({ header, content, footer }) => {
+import type { ReactNode } from "react";
+
+interface MainLayoutProps {
+  header?: ReactNode;
+  content?: ReactNode;
+  footer?: ReactNode;
+}
+
+const MainLayout = ({ header, content, footer }: MainLayoutProps) => {
   return (
     <div>
       {header ?? <h1>默认标题</h1>}
